@@ -1,15 +1,16 @@
 <!-- Emblem section -->
 <h1 align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=435&lines=Naufal+Pinandhita;Vibe+Coder;" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=58A6FF&center=true&vCenter=true&random=false&width=435&lines=Naufal+Pinandhita;" alt="Typing SVG" />
   </a>
 </h1>
 
-I'm **Naufal Pinandhita**, a student at **Vocational High School 2 Magelang** starting my journey to become a Software Engineering!
+Hallo! Terimakasih sudah datang di profileku, salam kenal yaa...
+Aku **Naufal Pinandhita** kalian bisa panggil **Nopal** atau **Pinan**!
 
 ---
 
-### Tech Stack
+### Apa yang Aku Kuasai??
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,js,tailwind,bootstrap,html,css" />
 </p>
@@ -24,10 +25,11 @@ I'm **Naufal Pinandhita**, a student at **Vocational High School 2 Magelang** st
 
 ---
 
-### What I'm up to
-- Pursuing my studies at Vocational High School 2 Magelang, majoring in software engineering
-- Collaborating as a front end developer on the Skanida Apps team
-- Passionate about mastering modern web technologies and building impactful user experiences
+### Bagaimana Perjalananku?
+- Belajar sebagai Siswa SMKN 2 Magelang dengan Program Kejuruan Pengembangan Perangkat Lunak dan Gim
+- Ikut dalam Tim Internal Sekolah untuk Membuat dan Mengembangkan Aplikasi Presensi Berbasis Android dengan Teknologi Face Recognition "Skanida Apps"
+- Magang Selama 4 Bulan sebagai Software Engineer yang Mengerjakan Banyak Website dari Nol Hingga Bisa Online menggunakan Laravel di PT. Reka Solusi Teknologi
+- Menjalani Praktik Kerja Lapangan di PT. Medika Digital Nusantara yang Memiliki Product App yaitu Morbis
 
 ---
 

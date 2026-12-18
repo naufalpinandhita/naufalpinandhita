@@ -32,10 +32,6 @@ I'm **Naufal Pinandhita**, a student at **Vocational High School 2 Magelang** st
 ---
 
 ### GitHub Stats
-<div align="center">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=naufalpinandhita&show_icons=true&theme=radical&hide=stars&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&icon_color=79c0ff"/>
-    <img height="200em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=naufalpinandhita&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9"/>
-</div>
 
 <div align="center">
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=naufalpinandhita&theme=radical&hide_border=true&background=0d1117&stroke=58a6ff&ring=79c0ff&fire=ff7b72&currStreakLabel=c9d1d9"/>

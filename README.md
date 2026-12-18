@@ -37,11 +37,6 @@ I'm **Naufal Pinandhita**, a student at **Vocational High School 2 Magelang** st
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=naufalpinandhita&theme=radical&hide_border=true&background=0d1117&stroke=58a6ff&ring=79c0ff&fire=ff7b72&currStreakLabel=c9d1d9"/>
 </div>
 
-<!-- GitHub Activity Graph -->
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=naufalpinandhita&theme=react-dark&hide_border=true" width="100%">
-</p>
-
 ---
 
 **Fun fact:** I like learning new things but I also like being lazy.
